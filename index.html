@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Search - January 2026</title>
+    
+    <!-- Linking external CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Page header -->
+        <h2>Encerramento da folha de pagamento - janeiro de 2026</h2>
+        
+        <!-- Search input field to filter employees dynamically -->
+        <input type="text" id="inputBusca" 
+               placeholder="🔍 Digite o nome do funcionário..." 
+               onkeyup="filtrarFuncionarios()">
+
+        <!-- Employee table structure -->
+        <table id="tabelaFuncionarios">
+            <thead>
+                <tr>
+                    <!-- Table headers -->
+                    <th>Nome</th>
+                    <th>Função</th>
+                    <th>Dias trabalhados no mês</th>
+                    <th>Remuneração</th>
+                </tr>
+            </thead>
+            <!-- Table body where rows will be injected dynamically via JavaScript -->
+            <tbody id="corpoTabela">
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Linking external JavaScript file for functionality -->
+    <script src="./index.js"></script>
+</body>
+</html>
